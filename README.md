@@ -127,14 +127,13 @@ I'm **Haji Ismael Ibrahim**, a software engineer based in Lakecity. I build back
 
 ```text
 Programming Languages:
-Bash                     3 hrs 19 mins     █████████░░░░░░░░░░░  43.37 %
-Java                     3 hrs 7 mins      ████████░░░░░░░░░░░░  40.66 %
-conf                     39 mins           ██░░░░░░░░░░░░░░░░░░   8.48 %
-Lua                      32 mins           █░░░░░░░░░░░░░░░░░░░   7.12 %
-Other                    1 mins            ░░░░░░░░░░░░░░░░░░░░   0.37 %
+Bash                     3 hrs 19 mins     █████████████░░░░░░░  62.58 %
+Java                     47 mins           ███░░░░░░░░░░░░░░░░░  14.90 %
+conf                     39 mins           ██░░░░░░░░░░░░░░░░░░  12.24 %
+Lua                      32 mins           ██░░░░░░░░░░░░░░░░░░  10.27 %
 ```
 
-Last 7 days · Updated 2026-12-01 UTC · Source: [WakaTime](https://wakatime.com/@00a59a24-7f70-4add-abf2-ff361b4693fc)
+Last 7 days · Updated 2026-12-03 UTC · Source: [WakaTime](https://wakatime.com/@00a59a24-7f70-4add-abf2-ff361b4693fc)
 <!--END_SECTION:waka-->
 
 </details><br>
