@@ -114,7 +114,7 @@ I'm **Haji Ismael Ibrahim**, a software engineer based in Lakecity. I build back
 
 <!--START_SECTION:dev-excuse-->
 <p align="center">
-    <em>“There iϟ α bug iη thiϟ code, but I doη't kηow which bug I'm tαlkiηg αbout.”</em><br>
+    <em>“We αre ηot iη the ϟαme verϟioη, heηce there iϟ α coηflict.”</em><br>
     <sub>— <a href="https://excuser-three.vercel.app">Excuser</a></sub>
 </p>
 <!--END_SECTION:dev-excuse-->
@@ -127,13 +127,12 @@ I'm **Haji Ismael Ibrahim**, a software engineer based in Lakecity. I build back
 
 ```text
 Programming Languages:
-Bash                     3 hrs 19 mins     █████████████░░░░░░░  62.58 %
-Java                     47 mins           ███░░░░░░░░░░░░░░░░░  14.90 %
-conf                     39 mins           ██░░░░░░░░░░░░░░░░░░  12.24 %
-Lua                      32 mins           ██░░░░░░░░░░░░░░░░░░  10.27 %
+Bash                     3 hrs 19 mins     ████████████████░░░░  79.00 %
+Lua                      32 mins           ███░░░░░░░░░░░░░░░░░  12.97 %
+conf                     20 mins           ██░░░░░░░░░░░░░░░░░░   8.04 %
 ```
 
-Last 7 days · Updated 2026-12-03 UTC · Source: [WakaTime](https://wakatime.com/@00a59a24-7f70-4add-abf2-ff361b4693fc)
+Last 7 days · Updated 2026-12-04 UTC · Source: [WakaTime](https://wakatime.com/@00a59a24-7f70-4add-abf2-ff361b4693fc)
 <!--END_SECTION:waka-->
 
 </details><br>
